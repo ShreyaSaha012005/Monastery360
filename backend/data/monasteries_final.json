@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Pemayangtse Monastery",
+    "summary": "The Pemayangtse Monastery is a Buddhist monastery in Pemayangtse, near Gyalshing in Sikkim, India. Founded in 1647 by Lama Lhatsun Chempo, it is one of the oldest and most important monasteries in Sikkim. Originally a small Lhakhang, it was expanded in 1705 and consecrated in 1710. It follows the Nyingma Order of Tibetan Buddhism and has historically supervised other monasteries of the same order in Sikkim.",
+    "source": "https://en.wikipedia.org/wiki/Pemayangtse_Monastery",
+    "translations": {
+      "Hindi": "पेमायंग्त्से मठ, पेमायंग्त्से में स्थित एक बौद्ध मठ है। 1647 में लामा लहत्सुन चेम्पो द्वारा स्थापित, यह सिक्किम के सबसे पुराने और महत्वपूर्ण मठों में से एक है। मूल रूप से एक छोटा लखंग, इसे 1705 में विस्तारित किया गया और 1710 में अभिषिक्त किया गया। यह न्यिंगमा परंपरा का पालन करता है।",
+      "Nepali": "पेमायंग्त्से गुम्बा सिक्किमको सबैभन्दा पुरानो र महत्वपूर्ण गुम्बाहरूमध्ये एक हो। यो १६४७ मा लामा ल्हात्सुन चेम्पोले स्थापना गरेका थिए। सुरुमा सानो ल्हाखाङ थियो, पछि विस्तार गरी १७१० मा अभिषेक गरिएको हो। यसले न्यिङ्मा परम्परा अनुसरण गर्छ।"
+    }
+  },
+  {
+    "name": "Rumtek Monastery",
+    "summary": "Rumtek Monastery, also called the Dharma Chakra Centre, is located near Gangtok, Sikkim. It was inaugurated in 1966 by the 16th Karmapa and serves as the seat in exile of the Gyalwang Karmapa. It is a major center of the Karma Kagyu school of Tibetan Buddhism.",
+    "source": "https://en.wikipedia.org/wiki/Rumtek_Monastery",
+    "translations": {
+      "Hindi": "रुमटेक मठ, जिसे धर्म चक्र केंद्र भी कहा जाता है, गंगटोक, सिक्किम के पास स्थित है। यह 1966 में 16वें कर्मापा द्वारा उद्घाटित किया गया और ग्यालवांग कर्मापा की निर्वासन में सीट है।",
+      "Nepali": "रुमटेक गुम्बा, जसलाई धर्म चक्र केन्द्र पनि भनिन्छ, सिक्किमको गान्तोक नजिकै अवस्थित छ। यो १९६६ मा १६ औं कर्मापाले उद्घाटन गरेका थिए।"
+    }
+  },
+  {
+    "name": "Tashiding Monastery",
+    "summary": "Tashiding Monastery, located about 27 km from Gyalshing in Sikkim, belongs to the Nyingma sect of Tibetan Buddhism. It is regarded as the most sacred monastery in Sikkim and is often called the 'Heart of Sikkim'. The annual Bumchu Festival held here is believed to predict the future of Sikkim for the coming year.",
+    "source": "https://en.wikipedia.org/wiki/Tashiding_Monastery",
+    "translations": {
+      "Hindi": "ताशीडिंग मठ, ग्यालशिंग से लगभग 27 किमी दूर स्थित है और इसे सिक्किम का सबसे पवित्र मठ माना जाता है। यहां आयोजित बुमचू उत्सव आने वाले वर्ष की भविष्यवाणी करता है।",
+      "Nepali": "तासी डिङ गुम्बा, ग्यालशिङबाट करिब २७ किलोमिटर टाढा अवस्थित छ। यो सिक्किमको सबैभन्दा पवित्र गुम्बा मानिन्छ र यहाँको बुमचु पर्वले आगामी वर्षको भविष्यवाणी गर्ने विश्वास गरिन्छ।"
+    }
+  },
+  {
+    "name": "Enchey Monastery",
+    "summary": "Enchey Monastery was established in 1909 above Gangtok, Sikkim. Belonging to the Nyingma order, it is believed to be blessed by Lama Drupthob Karpo, a tantric master. It is considered sacred as deities Khangchendzonga and Yabdean are said to reside here.",
+    "source": "https://en.wikipedia.org/wiki/Enchey_Monastery",
+    "translations": {
+      "Hindi": "एंचे मठ 1909 में गंगटोक, सिक्किम के ऊपर स्थापित किया गया था। यह न्यिंगमा परंपरा से संबंधित है और इसे लामा द्रुप्थोब कार्पो द्वारा आशीर्वाद प्राप्त माना जाता है।",
+      "Nepali": "एन्चे गुम्बा १९०९ मा गान्तोक, सिक्किममा स्थापना भएको हो। यो न्यिङ्मा परम्परासँग सम्बन्धित छ र यसलाई लाम ड्रुप्थोब कार्पोले आशीर्वाद दिएको विश्वास गरिन्छ।"
+    }
+  },
+  {
+    "name": "Phodong Monastery",
+    "summary": "Phodong Monastery, built in the early 18th century, is located 28 km from Gangtok, Sikkim. It was founded under the patronage of the king of Sikkim and is one of the important monasteries of the Karma Kagyu school of Tibetan Buddhism.",
+    "source": "https://en.wikipedia.org/wiki/Phodong_Monastery",
+    "translations": {
+      "Hindi": "फोडोंग मठ, 18वीं शताब्दी की शुरुआत में बनाया गया, गंगटोक से 28 किमी दूर है। यह कर्म कग्यू परंपरा का एक प्रमुख मठ है।",
+      "Nepali": "फोडोङ गुम्बा, १८ औं शताब्दीको सुरुवातमा बनेको, गान्तोकबाट २८ किलोमिटर टाढा छ। यो कर्म काग्यु परम्पराको महत्वपूर्ण गुम्बा हो।"
+    }
+  },
+  {
+    "name": "Ralang Monastery",
+    "summary": "Ralang Monastery, also called Ralong Palchen Choling, is a Kagyu sect monastery located near Ravangla in southern Sikkim. It is known for its extensive collection of paintings and thangkas.",
+    "source": "https://en.wikipedia.org/wiki/Ralang_Monastery",
+    "translations": {
+      "Hindi": "रलांग मठ, जिसे रलॉन्ग पालचेन चोलिंग भी कहा जाता है, दक्षिण सिक्किम में रावंगला के पास स्थित है। यह अपनी थांगका चित्रों के लिए प्रसिद्ध है।",
+      "Nepali": "रलाङ गुम्बा, जसलाई रलुङ पाल्चेन चोलिङ पनि भनिन्छ, दक्षिण सिक्किमको रावङलामा अवस्थित छ। यो चित्र र थाङ्का संग्रहको लागि प्रसिद्ध छ।"
+    }
+  },
+  {
+    "name": "Dubdi Monastery",
+    "summary": "Dubdi Monastery, also called Yuksom Monastery, was established in 1701 near Yuksom, Sikkim. It is considered the oldest monastery in Sikkim and is part of the Buddhist pilgrimage circuit of the region.",
+    "source": "https://en.wikipedia.org/wiki/Dubdi_Monastery",
+    "translations": {
+      "Hindi": "डुबडी मठ, जिसे युक्सोम मठ भी कहा जाता है, 1701 में स्थापित किया गया था। यह सिक्किम का सबसे पुराना मठ माना जाता है।",
+      "Nepali": "डुब्डी गुम्बा, जसलाई युक्सोम गुम्बा पनि भनिन्छ, १७०१ मा स्थापना भएको हो। यो सिक्किमको सबैभन्दा पुरानो गुम्बा मानिन्छ।"
+    }
+  },
+  {
+    "name": "Sanga Choeling Monastery",
+    "summary": "Sanga Choeling Monastery, founded in the 17th century by Lama Lhatsun Chempo, is located near Pelling, Sikkim. The name means 'Island of Secret Mantra Teachings'. It is one of the oldest monasteries in the region and is part of the Buddhist heritage circuit.",
+    "source": "https://en.wikipedia.org/wiki/Sanga_Choeling_Monastery",
+    "translations": {
+      "Hindi": "सांगा चोएलिंग मठ, 17वीं शताब्दी में स्थापित, पेलिंग के पास स्थित है। इसका अर्थ है 'गुप्त मंत्र शिक्षाओं का द्वीप'। यह क्षेत्र के सबसे पुराने मठों में से एक है।",
+      "Nepali": "साङ्गा चोएलिङ गुम्बा, १७ औं शताब्दीमा ल्हात्सुन चेम्पोले स्थापना गरेको, पेलिङ नजिक अवस्थित छ। यसको अर्थ 'गोप्य मन्त्र शिक्षाको टापु' हो।"
+    }
+  }
+]

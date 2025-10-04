@@ -1,0 +1,24 @@
+{
+  "rumtek": {
+    "id": "rumtek",
+    "names": { "en": "Rumtek Monastery", "ne": "रुम्टेक मठ" },
+    "descriptions": {
+      "en": "Rumtek Monastery (Dharma Chakra Centre) near Gangtok is the seat-in-exile of the Gyalwang Karmapa.",
+      "ne": "रुम्टेक मठ (धर्म चक्र केन्द्र) ग्याल्वाङ कार्मापा को निर्वासन सीट हो।"
+    },
+    "coordinates": { "lat": 27.3300, "lon": 88.6200 },
+    "tags": ["Karma Kagyu","Gangtok","largest"],
+    "source": "https://en.wikipedia.org/wiki/Rumtek_Monastery"
+  },
+  "pemayangtse": {
+    "id": "pemayangtse",
+    "names": { "en": "Pemayangtse Monastery", "ne": "पेमा याङ्त्से मठ" },
+    "descriptions": {
+      "en": "Pemayangtse Monastery is one of Sikkim's oldest Nyingma monasteries, near Pelling.",
+      "ne": "पेमा याङ्त्से मठ पेलिङ नजिकको निङ्मा परम्पराको पुरानो मठ हो।"
+    },
+    "coordinates": { "lat": 27.3091, "lon": 88.1800 },
+    "tags": ["Nyingma","Pelling","historic"],
+    "source": "https://en.wikipedia.org/wiki/Pemayangtse_Monastery"
+  }
+}
